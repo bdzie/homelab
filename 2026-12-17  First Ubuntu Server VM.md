@@ -29,21 +29,19 @@ hostname
 # On the VM: shut down cleanly
 sudo shutdown now
 ```
-
-## Problems & fixes
-## New terms (in my own words)
-- **Virtual Machine (VM):** A virtual pretend computer running inside of a real one.
-- **Hypervisor:** The software that runs VMs and shares out your real CPU and RAM and disk between them. I'm using Hyper-V.
-- **ISO:** A single file containing a whole install disc.
-- **LTS:** Long Term Support, a version that gets security updates for 5 years.
-- **UEFI:** The modern start-up program built into the motherboard, which loads the operating system, It replaced the old BIOS.
-- **Secure Boot:** A UEFI feature that only starts operating systems with a trusted signature.
-- **NAT:** Lets the VM reach the internet through your PC's connection (The default switch that was selected).
-- **DHCP:** A device gets its network address handed to it automatically.
-- **LVM:** A flexible way to manage disk space, so storage can be resized later.
-- **SSH:** A secure way to control a computer remotely from terminal.
-- **CIDR**: How big the network its on is, for example the bigger the number the smaller the network, basically indicated by showing where the Ip address splits from network numbers to the individual device ones.
-- **LUKS:** Linus's build in disk encryption, scrambles everything on disk so if a drive is stolen it is useless without the passphrase.
+## New terms
+- **Virtual Machine (VM):** A virtual pretend computer running inside of a real one
+- **Hypervisor:** The software that runs VMs and shares out your real CPU and RAM and disk between them. I'm using Hyper-V
+- **ISO:** A single file containing a whole install disc
+- **LTS:** Long Term Support, a version that gets security updates for 5 years
+- **UEFI:** The modern start-up program built into the motherboard, which loads the operating system, It replaced the old BIOS
+- **Secure Boot:** A UEFI feature that only starts operating systems with a trusted signature
+- **NAT:** Lets the VM reach the internet through your PC's connection (The default switch that was selected)
+- **DHCP:** A device gets its network address handed to it automatically
+- **LVM:** A flexible way to manage disk space, so storage can be resized later
+- **SSH:** A secure way to control a computer remotely from terminal
+- **CIDR**: How big the network its on is, for example the bigger the number the smaller the network, basically indicated by showing where the Ip address splits from network numbers to the individual device ones
+- **LUKS:** Linus's build in disk encryption, scrambles everything on disk so if a drive is stolen it is useless without the passphrase
 ## Questions for later
 - What's the practical difference between Generation 1 and Generation 2 VMs?
 - How does subnetting work? What does `/20` vs `/24` really mean?
