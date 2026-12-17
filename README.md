@@ -1,4 +1,4 @@
-# homelab
+# Homelab
 
 Notes, configs and scripts from building my home lab.
 
